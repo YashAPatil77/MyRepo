@@ -5,7 +5,7 @@ def get_user(user_id):
     return {"id": user_id, "name": "Yash"}
 
 def create_user(name):
-    return {"id": 101, "name": name}
+    return {"id": 102, "name": "Jamshed"}
 
 def delete_user(user_id):
     return f"User {user_id} deleted"
